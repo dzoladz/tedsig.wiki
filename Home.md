@@ -6,16 +6,13 @@ Synchronous and Asynchronous Virtual Conference
 - Slack workspace for real-time conversation? How to facilitate discussion or
   hallway track?
 
-## Intro, Logistics, who will do this?
-- 10 minutes
-
 ## Keynote Speaker, "Kick-Off Thoughts", Keep it short 20 minutes
 To frame and set tone of event
 - Shannon Mattern [What Can You Do With The "Smart" City?](https://www.youtube.com/watch?v=b4uaLmjLW1c)
 - John Jung [Speculative Design](http://johnjung.us/speculative-design/)
 
 
-## Previously Recorded, yet Inspired Talks, that can be recontextualized or positioned in relation to libraries and information professions.
+#### Previously Recorded, yet Inspired Talks, that can be recontextualized or positioned in relation to libraries and information professions.
 - Benjamin Bratton ()
 - Matt Benzing 
 
@@ -26,7 +23,7 @@ To frame and set tone of event
 - SPARQL (too niche? But... hints at deep technological understanding and skill, or `bringing the technical back to technical services`)
 - Python, R, Bash (programming skills, or code, fit nicely)
 
-## Lightning Talks
+#### Lightning Talks
 - List of Book Recommendations
 - Top 5 Podcasts
 
