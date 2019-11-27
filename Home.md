@@ -6,18 +6,25 @@ Synchronous and Asynchronous Virtual Conference
 - Slack workspace for real-time conversation? How to facilitate discussion or
   hallway track?
 
-## Speakers
-- Shannon Mattern
-- Benjamin Bratton
-- John Jung
-- Matt Benzing
+## Intro, Logistics, who will do this?
+- 10 minutes
+
+## Keynote Speaker, "Kick-Off Thoughts", Keep it short 20 minutes
+To frame and set tone of event
+- Shannon Mattern [What Can You Do With The "Smart" City?](https://www.youtube.com/watch?v=b4uaLmjLW1c)
+- John Jung [Speculative Design](http://johnjung.us/speculative-design/)
+
+
+## Previously Recorded, yet Inspired Talks, that can be recontextualized or positioned in relation to libraries and information professions.
+- Benjamin Bratton ()
+- Matt Benzing 
 
 ## Topics
-- Machine Learning and AI for MARC (Craig Bowman)
-- Speculative Futures
-- Technologies from Other Industries
-- SPARQL
-- Python, R, Bash
+- Machine Learning and AI for MARC (Craig Bowman? Andromeda Yelton?)
+- Speculative Futures (John Jung?)
+- Technologies from Other Industries (Probably many Ohio folks can speak to this topic)
+- SPARQL (too niche? But... hints at deep technological understanding and skill, or `bringing the technical back to technical services`)
+- Python, R, Bash (programming skills, or code, fit nicely)
 
 ## Lightning Talks
 - List of Book Recommendations
