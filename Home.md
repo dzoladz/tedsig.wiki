@@ -20,7 +20,7 @@ To frame and set tone of event
 - Matt Benzing 
 
 ## Topics
-- Machine Learning and AI for MARC (Craig Bowman? Andromeda Yelton?)
+- Machine Learning and AI for MARC (Craig Boman? Andromeda Yelton?)
 - Speculative Futures (John Jung?)
 - Technologies from Other Industries (Probably many Ohio folks can speak to this topic)
 - SPARQL (too niche? But... hints at deep technological understanding and skill, or `bringing the technical back to technical services`)
