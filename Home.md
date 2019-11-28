@@ -36,6 +36,8 @@ To frame and set tone of event
 - Diogenes' Hypotheses  
 Audio preprocessing task to enhance transcription of orations at street-level [Spleeter](https://github.com/deezer/spleeter)  
 What `forensic audio` tools can be brought into the archives or digital object space?
+- Remember Watson?  
+[Watson Studio](https://dataplatform.cloud.ibm.com/)
 
 
 ## Data
@@ -62,6 +64,9 @@ What `forensic audio` tools can be brought into the archives or digital object s
 #### Datasets
 - https://github.com/DocNow/catalog
 - https://www.hdfgroup.org/
+
+#### Training Datasets
+- [MNIST DATABASE of handwritten digits](http://yann.lecun.com/exdb/mnist/)
 
 #### Machine Learning
 - https://streamlit.io/
