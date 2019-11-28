@@ -16,7 +16,7 @@ To frame and set tone of event
 - Tord Nilsen  
 [GLAM Full Stack Developer](https://medium.com/tordnilsen)  
 [website](http://www.tordnilsen.no/home)
-- Yi Shen
+- Yi Shen  
 ['Smart' Libraries](https://datascience.codata.org/articles/10.5334/dsj-2019-011/)   
 [Intelligent Infrastructure for Human-Centered Communities](https://journals.sagepub.com/eprint/VyV4XwePmcXfTZETSRQD/full#articleShareContainer)
 
