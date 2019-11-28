@@ -13,6 +13,8 @@ To frame and set tone of event
 - John Jung  
 [Speculative Design](http://johnjung.us/speculative-design/)  
 [website](http://johnjung.us/)
+- Tord Nilsen  
+[GLAM Full Stack Developer](https://medium.com/tordnilsen)
 
 
 #### Previously Recorded, yet Inspired Talks, that can be recontextualized or positioned in relation to libraries and information professions.
