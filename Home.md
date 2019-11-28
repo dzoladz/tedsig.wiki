@@ -28,11 +28,14 @@ To frame and set tone of event
 
 ## Computational Archives - Primary Document Space/Tasks
 - Speech Recognition, OCR, Translation, Summarization, Image Captioning [VizSeq: A Visual Analysis Toolkit for Text Generation Tasks](https://arxiv.org/pdf/1909.05424.pdf)
--
+
 
 #### Lightning Talks
 - List of Book Recommendations
 - Top 5 Podcasts
+- Diogenes' Hypotheses  
+Audio preprocessing task to enhance transcription of orations at street-level [Spleeter](https://github.com/deezer/spleeter)  
+What `forensic audio` tools can be brought into the archives or digital object space?
 
 
 ## Data
