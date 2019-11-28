@@ -33,10 +33,10 @@ To frame and set tone of event
 #### Lightning Talks
 - List of Book Recommendations
 - Top 5 Podcasts
-- Diogenes' Hypotheses  
+- _Diogenes' Hypotheses_  
 Audio preprocessing task to enhance transcription of orations at street-level [Spleeter](https://github.com/deezer/spleeter)  
 What `forensic audio` tools can be brought into the archives or digital object space?
-- Remember Watson?  
+- _Remember Watson?_  
 [Watson Studio](https://dataplatform.cloud.ibm.com/)
 
 
