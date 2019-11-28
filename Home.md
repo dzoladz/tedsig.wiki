@@ -23,6 +23,10 @@ To frame and set tone of event
 - SPARQL (too niche? But... hints at deep technological understanding and skill, or `bringing the technical back to technical services`)
 - Python, R, Bash (programming skills, or code, fit nicely)
 
+## Computational Archives - Primary Document Space/Tasks
+- Speech Recognition, OCR, Translation, Summarization, Image Captioning [VizSeq: A Visual Analysis Toolkit for Text Generation Tasks](https://arxiv.org/pdf/1909.05424.pdf)
+-
+
 #### Lightning Talks
 - List of Book Recommendations
 - Top 5 Podcasts
