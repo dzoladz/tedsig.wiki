@@ -14,7 +14,8 @@ To frame and set tone of event
 [Speculative Design](http://johnjung.us/speculative-design/)  
 [website](http://johnjung.us/)
 - Tord Nilsen  
-[GLAM Full Stack Developer](https://medium.com/tordnilsen)
+[GLAM Full Stack Developer](https://medium.com/tordnilsen)  
+[website](http://www.tordnilsen.no/home)
 
 
 #### Previously Recorded, yet Inspired Talks, that can be recontextualized or positioned in relation to libraries and information professions.
