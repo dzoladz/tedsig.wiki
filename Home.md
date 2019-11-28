@@ -8,9 +8,11 @@ Synchronous and Asynchronous Virtual Conference
 
 ## Keynote Speaker, "Kick-Off Thoughts", Keep it short 20 minutes
 To frame and set tone of event
-- Shannon Mattern [What Can You Do With The "Smart" City?](https://www.youtube.com/watch?v=b4uaLmjLW1c)
-- John Jung
-* [Speculative Design](http://johnjung.us/speculative-design/)
+- Shannon Mattern  
+[What Can You Do With The "Smart" City?](https://www.youtube.com/watch?v=b4uaLmjLW1c)
+- John Jung  
+[Speculative Design](http://johnjung.us/speculative-design/)  
+[website](http://johnjung.us/)
 
 
 #### Previously Recorded, yet Inspired Talks, that can be recontextualized or positioned in relation to libraries and information professions.
