@@ -16,7 +16,8 @@ To frame and set tone of event
 - Tord Nilsen  
 [GLAM Full Stack Developer](https://medium.com/tordnilsen)  
 [website](http://www.tordnilsen.no/home)
-
+- Yi Shen, 'Smart' Libraries  
+[Intelligent Infrastructure for Human-Centered Communities(https://journals.sagepub.com/eprint/VyV4XwePmcXfTZETSRQD/full#articleShareContainer)
 
 #### Previously Recorded, yet Inspired Talks, that can be recontextualized or positioned in relation to libraries and information professions.
 - Benjamin Bratton ()
