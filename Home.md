@@ -22,7 +22,8 @@ To frame and set tone of event
 
 #### Previously Recorded, yet Inspired Talks, that can be recontextualized or positioned in relation to libraries and information professions.
 - Benjamin Bratton ()
-- Matt Benzing 
+- Matt Benzing
+- Terry Reese (MarcEdit Road Mapping, e.g. https://blog.reeset.net/archives/2842)
 
 ## Topics
 - Machine Learning and AI for MARC (Craig Boman? Andromeda Yelton?)
