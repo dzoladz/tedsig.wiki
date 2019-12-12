@@ -84,3 +84,5 @@ What `forensic audio` tools can be brought into the archives or digital object s
 
 http://incrediblemachines.info/
 https://plot.ly/dash/
+https://www.scylladb.com/
+https://www.snowflake.com/
