@@ -1,4 +1,4 @@
-### DNS:
+### Technical Infrastructure
 ALAO DNS CNAME entry for tedsig.alaoweb.org aliased to my GitHub Account
 ```bash
 ➜  dzoladz dig +noall +answer tedsig.alaoweb.org
