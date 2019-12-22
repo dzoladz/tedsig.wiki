@@ -6,20 +6,6 @@ Synchronous and Asynchronous Virtual Conference
 - Slack workspace for real-time conversation? How to facilitate discussion or
   hallway track?
 
-## Keynote Speaker, "Kick-Off Thoughts", Keep it short 20 minutes
-To frame and set tone of event
-- Shannon Mattern  
-[What Can You Do With The "Smart" City?](https://www.youtube.com/watch?v=b4uaLmjLW1c)
-- John Jung  
-[Speculative Design](http://johnjung.us/speculative-design/)  
-[website](http://johnjung.us/)
-- Tord Nilsen  
-[GLAM Full Stack Developer](https://medium.com/tordnilsen)  
-[website](http://www.tordnilsen.no/home)
-- Yi Shen  
-['Smart' Libraries](https://datascience.codata.org/articles/10.5334/dsj-2019-011/)   
-[Intelligent Infrastructure for Human-Centered Communities](https://journals.sagepub.com/eprint/VyV4XwePmcXfTZETSRQD/full#articleShareContainer)
-
 #### Previously Recorded, yet Inspired Talks, that can be recontextualized or positioned in relation to libraries and information professions.
 - Benjamin Bratton ()
 - Matt Benzing
