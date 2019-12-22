@@ -3,6 +3,7 @@ Topics... and Formats
 ## Machine Learning
 - https://streamlit.io/
 - Machine Learning and AI for MARC (Craig Boman? Andromeda Yelton?)
+- Training Datasets : [MNIST DATABASE of handwritten digits](http://yann.lecun.com/exdb/mnist/)
 
 ## Speculative Futures
 - Speculative Design (John Jung?)
@@ -18,7 +19,6 @@ Topics... and Formats
 ## Computational Archives - Primary Document Space/Tasks
 - Speech Recognition, OCR, Translation, Summarization, Image Captioning [VizSeq: A Visual Analysis Toolkit for Text Generation Tasks](https://arxiv.org/pdf/1909.05424.pdf)
 
-
 ## Lightning Talks
 - List of Book Recommendations
 - Top 5 Podcasts
@@ -29,7 +29,10 @@ What `forensic audio` tools can be brought into the archives or digital object s
 [Watson Studio](https://dataplatform.cloud.ibm.com/)
 
 
-## Data
+## Data & Metadata
+
+[Enrichment, Enhancement, or Data Correction of Records]
+- [Open Knowledge Maps](https://openknowledgemaps.org/)
 
 [Jupyter]
 - ContainDS [link](https://containds.com/)
@@ -51,17 +54,6 @@ What `forensic audio` tools can be brought into the archives or digital object s
 - https://github.com/DocNow/catalog
 - https://www.hdfgroup.org/
 
-[Training Datasets]
-- [MNIST DATABASE of handwritten digits](http://yann.lecun.com/exdb/mnist/)
-
-
-
-#### Enrichment, Enhancement, or Data Correction of Records
-- [Open Knowledge Maps](https://openknowledgemaps.org/)
-
-## Research
-
-- http://incrediblemachines.info/
+[Dashboarding]
 - https://plot.ly/dash/
 - https://www.scylladb.com/
-- https://www.snowflake.com/
