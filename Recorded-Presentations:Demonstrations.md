@@ -5,7 +5,7 @@ These could be divided into track, or the entire conference could be single trac
 Provide inspiration, stir curiosity, re-contextualize common elements to shift the discussion elsewhere.
 
 ## List of Potential Pre-Recorded Talks
-Previously Recorded - yet inspired talks - that can be re-contextualized or positioned in relation to libraries and information professions.
+Previously Recorded - yet inspired talks - that can be re-contextualized or positioned in relation to libraries and information professions. e.g. Technologies from Other Industries and how those relate to, reframe, challenge assumptions, or make obsolete library technologies, practices, and workflows.
 
 - Shannon Mattern  
 [What Can You Do With The "Smart" City?](https://www.youtube.com/watch?v=b4uaLmjLW1c)
