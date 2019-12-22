@@ -1,5 +1,7 @@
 To frame and set tone of the event, a la keynote speaker, but without the requirement of focusing on a singular central theme. Complex research threads, idea fabrics, generative fiction, or demonstrations should all be weighed equally. Keep it short (20 minutes).
 
+Keynotes can be eliminated. Keynote could be live and in-person. Keynote could be delivered using video conference applications.
+
 ## Potential Speakers List
 - John Jung  
 [Speculative Design](http://johnjung.us/speculative-design/)  
