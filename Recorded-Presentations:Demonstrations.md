@@ -4,7 +4,11 @@ These could be divided into track, or the entire conference could be single trac
 
 Provide inspiration, stir curiosity, re-contextualize common elements to shift the discussion elsewhere.
 
-## Possible List of Contextualized Pre-Recorded 
+## List of Potential Pre-Recorded Talks
+Previously Recorded - yet inspired talks - that can be re-contextualized or positioned in relation to libraries and information professions.
 
 - Shannon Mattern  
 [What Can You Do With The "Smart" City?](https://www.youtube.com/watch?v=b4uaLmjLW1c)
+- Benjamin Bratton ()
+- Matt Benzing
+- Terry Reese (MarcEdit Road Mapping, e.g. https://blog.reeset.net/archives/2842)
