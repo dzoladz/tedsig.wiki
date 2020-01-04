@@ -3,7 +3,13 @@
 - http://incrediblemachines.info/
 - https://www.niso.org/events/2019/11/impact-interface-traditional-and-non-traditional-content
 - https://github.com/ASCLnet/SWRegistryWorkshop
+- https://theorizingtheweb.org/
 
 ### Organizations
 
 http://situationlab.org/
+http://nearfuturelaboratory.com/
+
+### People
+Tim Durfee - https://www.timdurfee.com/
+Julian Bleeker - http://nearfuturelaboratory.com/about/julian-bleecker.html
