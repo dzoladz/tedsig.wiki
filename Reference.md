@@ -7,8 +7,8 @@
 
 ### Organizations
 
-http://situationlab.org/
-http://nearfuturelaboratory.com/
+- http://situationlab.org/
+- http://nearfuturelaboratory.com/
 
 ### People
 Tim Durfee - https://www.timdurfee.com/
