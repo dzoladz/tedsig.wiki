@@ -9,7 +9,7 @@ Previously Recorded - yet inspired talks - that can be re-contextualized or posi
 
 - Shannon Mattern  
 [What Can You Do With The "Smart" City?](https://www.youtube.com/watch?v=b4uaLmjLW1c)
-- Benjamin Bratton
+- Benjamin Bratton  
 [The Stack, interview](https://www.youtube.com/watch?v=W8My0aLsIMA)
 - Matt Benzing
 - Terry Reese (MarcEdit Road Mapping, e.g. https://blog.reeset.net/archives/2842)
