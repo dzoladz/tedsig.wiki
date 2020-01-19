@@ -13,5 +13,7 @@ Previously Recorded - yet inspired talks - that can be re-contextualized or posi
 [The Stack, interview](https://www.youtube.com/watch?v=W8My0aLsIMA)
 - Matt Benzing
 - Terry Reese (MarcEdit Road Mapping, e.g. https://blog.reeset.net/archives/2842)
+- City as ILS, analogous systems
+[video](https://www.youtube.com/watch?v=3S3eEtx8cp0)
 - Kiasmos  
 [Closing](https://www.youtube.com/watch?v=4fHw4GeW3EU)
