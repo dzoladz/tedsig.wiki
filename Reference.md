@@ -14,6 +14,11 @@
 - Tim Durfee - https://www.timdurfee.com/
 - Julian Bleeker - http://nearfuturelaboratory.com/about/julian-bleecker.html
 
+### Books
+
+### Get Photos  
+https://www.pexels.com/
+
 ### Shows
 - Black Mirror - https://www.netflix.com/title/70264888
 - Postscapes - https://www.postscapes.com/internet-of-things-award/design-fiction/
