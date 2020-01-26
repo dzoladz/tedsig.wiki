@@ -8,6 +8,9 @@ Topics... and Formats
 ## Speculative Futures
 - Speculative Design (John Jung?)
 
+## Waste, Recycling, Minification (Tiny homes)
+- [High levels of heavy metals in rice from a typical E-waste recycling area in southeast China](https://www.ncbi.nlm.nih.gov/pubmed/18289635)
+
 ## Programming Langauges & DevOps Librarians
 "Bringing the technical back to technical services"
 
