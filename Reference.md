@@ -22,3 +22,6 @@ https://www.pexels.com/
 ### Shows
 - Black Mirror - https://www.netflix.com/title/70264888
 - Postscapes - https://www.postscapes.com/internet-of-things-award/design-fiction/
+
+### Articles
+- Human Centered Design Considered Harmful - https://www.jussipasanen.com/human-centred-design-considered-harmful/
