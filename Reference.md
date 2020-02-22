@@ -9,12 +9,16 @@
 
 - http://situationlab.org/
 - http://nearfuturelaboratory.com/
+- https://futuretodayinstitute.com/
 
 ### People
 - Tim Durfee - https://www.timdurfee.com/
 - Julian Bleeker - http://nearfuturelaboratory.com/about/julian-bleecker.html
 
 ### Books
+Check OhioLINK for the following titles:
+- Speculative Everything: Design, Fiction, and Social Dreaming - https://mitpress.mit.edu/books/speculative-everything
+- The Terraforming - https://www.naibooksellers.nl/the-terraforming-benjamin-h-bratton.html
 
 ### Get Photos  
 https://www.pexels.com/
