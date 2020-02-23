@@ -5,6 +5,9 @@
 - https://github.com/ASCLnet/SWRegistryWorkshop
 - https://theorizingtheweb.org/
 
+### Events
+- Design After the End of the World: Speculative Design and Climate - https://www.latitudechicago.org/classes-and-workshops/reading-group-design-after-the-end-of-the-world
+
 ### Organizations
 
 - http://situationlab.org/
