@@ -18,6 +18,10 @@
 - Tim Durfee - https://www.timdurfee.com/
 - Julian Bleeker - http://nearfuturelaboratory.com/about/julian-bleecker.html
 
+### Podcasts
+- Capture over 400x C02 as trees with AI and Python - https://talkpython.fm/episodes/show/250/capture-over-400x-c02-as-trees-with-ai-and-python
+- Climate change and your Python code - https://talkpython.fm/episodes/show/248/climate-change-and-your-python-code
+
 ### Books
 Check OhioLINK for the following titles:
 - Speculative Everything: Design, Fiction, and Social Dreaming - https://mitpress.mit.edu/books/speculative-everything
