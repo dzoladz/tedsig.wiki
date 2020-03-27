@@ -60,3 +60,8 @@ What `forensic audio` tools can be brought into the archives or digital object s
 [Dashboarding]
 - https://plot.ly/dash/
 - https://www.scylladb.com/
+
+## Quotes
+
+A footnote from Thomas Moynihan's _Spinal Catastrophism_ as an extraction of the work of Russian physiologist Alexei Alexeyevich Ukhtomsky
+> we perceive the world as anticipations of its future
