@@ -10,3 +10,17 @@ Why? New modes of presentation can open a path for fresh voices to enter the nar
 I'm thinking of calling the event itself, TEDSIG, to work double duty to simultaneously highlight our interest group and provide a memorable name.
 
 I’m trying to strike a tone that’s forward thinking, creative, exploratory, and comfortable looking at how other industries function… as a way to highlight, contradict, amplify, speculate upon, or design alternative solutions or paths that libraries might take moving forward.
+
+***
+
+> How does one remain focused in the wake of a global crisis? By thinking of alternative futures, of course.
+> We don't have the philosophical tools for handling the unknown, do we?
+
+The question is not, is there value in speculating on the future? But about possessing the tools to actively engage in the speculation and aid in the design of reality.
+
+Painting a world for someone else to live in.
+
+We write the fictions
+
+
+
